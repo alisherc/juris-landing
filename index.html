@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juris — Юридический AI-ассистент</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 640px;
+            text-align: center;
+        }
+        .logo {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(90deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 2rem;
+        }
+        .description {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #cbd5e1;
+            margin-bottom: 2.5rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+        }
+        .feature {
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 1.2rem;
+            text-align: left;
+        }
+        .feature-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+        .feature h3 { font-size: 0.95rem; margin-bottom: 0.3rem; }
+        .feature p { font-size: 0.85rem; color: #94a3b8; }
+        .cta {
+            display: inline-block;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .footer {
+            margin-top: 3rem;
+            font-size: 0.85rem;
+            color: #475569;
+        }
+        @media (max-width: 480px) {
+            .features { grid-template-columns: 1fr; }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">⚖️</div>
+        <h1>Juris</h1>
+        <p class="tagline">Юридический AI-ассистент для бизнеса в Казахстане</p>
+        <p class="description">
+            Juris — это умный чат-бот на базе искусственного интеллекта, который помогает разобраться 
+            в казахстанском законодательстве. Задайте вопрос в WhatsApp и получите понятный ответ 
+            с ссылками на законы.
+        </p>
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">📚</div>
+                <h3>База законов</h3>
+                <p>Более 700 нормативных актов Республики Казахстан</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">💬</div>
+                <h3>WhatsApp</h3>
+                <p>Удобный доступ прямо в мессенджере</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🤖</div>
+                <h3>AI-технологии</h3>
+                <p>Точные ответы на основе RAG и Claude AI</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🇰🇿</div>
+                <h3>Казахстан</h3>
+                <p>Специализация на местном праве</p>
+            </div>
+        </div>
+        <a href="https://wa.me/77477414245" class="cta">Написать в WhatsApp</a>
+        <p class="footer">© 2026 Juris. Алматы, Казахстан</p>
+    </div>
+</body>
+</html>
